@@ -60,6 +60,18 @@ export const inHouseDoctors: Doctor[] = [
     image: "/images/Dipanjali.webp",
   },
   {
+    id: "dr-sanjay-anant-mahadik",
+    name: "Dr. Sanjay Anant Mahadik",
+    qualifications: "MBBS, DO, DNB, FMRF",
+    degreesLine1: "MBBS, DO",
+    degreesLine2: "DNB, FMRF",
+    role: "Senior Consultant Ophthalmologist",
+    department: "Phaco-Refractive & Cornea Surgery",
+    departmentLine1: "Phaco-Refractive &",
+    departmentLine2: "Cornea Surgery",
+    image: "/images/Sanjay_Anant.webp",
+  },
+  {
     id: "dr-paruldeep-chakma",
     name: "Dr. Paruldeep Chakma",
     qualifications: "MBBS, MS, FAEH",

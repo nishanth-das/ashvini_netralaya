@@ -946,7 +946,7 @@ export default function Home2Page() {
                         Clinical Speciality
                       </span>
                       <p className="text-xs sm:text-[13px] font-semibold text-slate-800 leading-snug">
-                        {doctor.department}
+                        {doctor.department || doctor.role}
                       </p>
                     </div>
 

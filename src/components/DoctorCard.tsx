@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { Calendar, Award, ShieldCheck, Stethoscope } from "lucide-react";
+import { Calendar, Award } from "lucide-react";
 import { Doctor } from "@/data/doctors";
 import { siteConfig } from "@/data/siteConfig";
 
@@ -47,42 +47,42 @@ export function DoctorCard({ doctor, onBookDoctor }: DoctorCardProps) {
         </div>
 
         {/* Doctor Information */}
-        <div className="space-y-2">
+        <div className="space-y-2.5">
           <h3 className="font-bold text-lg text-slate-900 group-hover:text-[#1c88c6] transition-colors leading-snug font-sans">
             {doctor.name}
           </h3>
 
-          {/* Degrees in Two Lines with increased, readable font */}
-          <div className="min-h-[50px] flex items-center justify-center">
-            <div className="inline-flex items-center justify-center gap-2 px-3.5 py-1.5 rounded-xl bg-slate-50 border border-slate-200/80 shadow-2xs">
-              <Award className="w-4 h-4 text-[#1c88c6] shrink-0" />
-              <div className="flex flex-col items-center justify-center text-center leading-tight">
-                <span className="block text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight whitespace-nowrap">
-                  {doctor.degreesLine1 || doctor.qualifications}
+          {/* Academic Degrees */}
+          <div className="min-h-[34px] flex items-center justify-center px-1">
+            <div className="inline-flex items-center justify-center gap-1.5 px-3 py-1 rounded-full bg-slate-50 border border-slate-200/80 text-center">
+              <Award className="w-3.5 h-3.5 text-[#1c88c6] shrink-0" />
+              {doctor.degreesLine1 && doctor.degreesLine2 ? (
+                <div className="flex flex-col items-center leading-tight text-xs font-bold text-slate-700">
+                  <span>{doctor.degreesLine1}</span>
+                  <span className="pt-0.5">{doctor.degreesLine2}</span>
+                </div>
+              ) : (
+                <span className="text-xs sm:text-[13px] font-bold text-slate-700 tracking-tight leading-snug">
+                  {doctor.qualifications}
                 </span>
-                {doctor.degreesLine2 && (
-                  <span className="block text-xs sm:text-[13px] font-bold text-slate-800 tracking-tight whitespace-nowrap pt-0.5">
-                    {doctor.degreesLine2}
-                  </span>
-                )}
-              </div>
+              )}
             </div>
           </div>
 
           {doctor.role && (
-            <div className="pt-0.5 min-h-[30px] flex items-center justify-center">
-              <span className="inline-block px-3 py-1 text-xs font-bold rounded-full bg-sky-50 text-[#1c88c6] border border-sky-200/80">
+            <div className="pt-0.5 flex items-center justify-center">
+              <span className="inline-block px-3.5 py-1 text-xs font-bold rounded-full bg-sky-50 text-[#1c88c6] border border-sky-200/80 leading-snug">
                 {doctor.role}
               </span>
             </div>
           )}
 
-          {doctor.department && (
-            <div className="text-xs text-slate-600 leading-relaxed min-h-[38px] flex flex-col items-center justify-center px-1 text-center">
+          {doctor.department && doctor.department !== doctor.role && (
+            <div className="text-xs sm:text-[13px] font-medium text-slate-600 leading-snug flex flex-col items-center justify-center px-1 text-center">
               {doctor.departmentLine1 && doctor.departmentLine2 ? (
                 <>
-                  <span className="block whitespace-nowrap">{doctor.departmentLine1}</span>
-                  <span className="block whitespace-nowrap">{doctor.departmentLine2}</span>
+                  <span className="block">{doctor.departmentLine1}</span>
+                  <span className="block">{doctor.departmentLine2}</span>
                 </>
               ) : (
                 <span>{doctor.department}</span>

@@ -59,8 +59,8 @@ export const blogPosts: BlogPost[] = [
     updatedAt: "November 16, 2026",
     author: {
       name: "Dr. Anurag Majumdar",
-      role: "Chairman and CEO | Phaco & Anterior Segment Surgery",
-      qualifications: "MBBS, MS (Ophthalmology)",
+      role: "Chairman & CEO | Chief Phaco-Refractive Surgeon",
+      qualifications: "MBBS, MS",
       image: "/images/DrAnuragMajumder.webp",
     },
     seo: {
@@ -299,8 +299,8 @@ export const blogPosts: BlogPost[] = [
     updatedAt: "November 14, 2026",
     author: {
       name: "Dr. Dipanjali Majumder",
-      role: "Glaucoma and Phaco Surgeon",
-      qualifications: "MBBS, MS (Ophthalmology), Fellowship in Glaucoma",
+      role: "Senior Glaucoma & Phaco Surgeon",
+      qualifications: "MBBS, MS, Fellowship in Glaucoma",
       image: "/images/Dipanjali.webp",
     },
     seo: {
@@ -414,8 +414,8 @@ export const blogPosts: BlogPost[] = [
     updatedAt: "November 12, 2026",
     author: {
       name: "Dr. Paichainda Mog",
-      role: "Chief Paediatric Ophthalmology Consultant",
-      qualifications: "MBBS, MS (Ophthalmology)",
+      role: "Chief Paediatric Ophthalmology and Squint Surgeon",
+      qualifications: "MBBS, MS",
       image: "/images/Paichanda-Mog.webp",
     },
     seo: {
@@ -526,8 +526,8 @@ export const blogPosts: BlogPost[] = [
     updatedAt: "November 11, 2026",
     author: {
       name: "Dr. Subrata Saha",
-      role: "Chief Operating Officer | Phaco & Anterior Segment Surgery",
-      qualifications: "MBBS, MS (Ophthalmology)",
+      role: "Chief Operating Officer | Senior Phaco-Refractive Surgeon",
+      qualifications: "MBBS, MS",
       image: "/images/Dr-Subrata.webp",
     },
     seo: {
@@ -636,8 +636,8 @@ export const blogPosts: BlogPost[] = [
     updatedAt: "November 09, 2026",
     author: {
       name: "Dr. Paruldeep Chakma",
-      role: "Consultant Ophthalmologist | Aravind Eye Hospital Fellow",
-      qualifications: "MBBS, MS, FAEH (Glaucoma & Refractive Surgery)",
+      role: "Chief Glaucoma & Phaco Surgeon",
+      qualifications: "MBBS, MS, FAEH (Glaucoma)",
       image: "/images/Dr-paruldeep.webp",
     },
     seo: {

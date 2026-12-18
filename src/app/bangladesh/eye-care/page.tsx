@@ -1015,9 +1015,9 @@ export default function BangladeshEyeCarePage() {
               </div>
               <div className="space-y-1">
                 <h3 className="font-bold text-base text-slate-900 font-bengali-heading">ডাঃ অনুরাগ মজুমদার</h3>
-                <p className="text-xs text-[#0c6ba1] font-semibold">MBBS, MS (Ophthalmology)</p>
+                <p className="text-xs text-[#0c6ba1] font-semibold">MBBS, MS</p>
                 <p className="text-xs sm:text-[13px] text-slate-600 mt-1 leading-relaxed font-normal">
-                  চেয়ারম্যান ও সিইও (ফ্যাকো ও অ্যান্টেরিওর সেগমেন্ট সার্জারি)
+                  চেয়ারম্যান ও সিইও (চিফ ফ্যাকো-রিফ্র্যাক্টিভ সার্জন)
                 </p>
               </div>
             </div>
@@ -1034,9 +1034,9 @@ export default function BangladeshEyeCarePage() {
               </div>
               <div className="space-y-1">
                 <h3 className="font-bold text-base text-slate-900 font-bengali-heading">ডাঃ সুব্রত সাহা</h3>
-                <p className="text-xs text-[#0c6ba1] font-semibold">MBBS, MS (Ophthalmology)</p>
+                <p className="text-xs text-[#0c6ba1] font-semibold">MBBS, MS</p>
                 <p className="text-xs sm:text-[13px] text-slate-600 mt-1 leading-relaxed font-normal">
-                  চিফ অপারেটিং অফিসার (ফ্যাকো ও অ্যান্টেরিওর সেগমেন্ট সার্জারি)
+                  চিফ অপারেটিং অফিসার (সিনিয়র ফ্যাকো-রিফ্র্যাক্টিভ সার্জন)
                 </p>
               </div>
             </div>
@@ -1072,9 +1072,9 @@ export default function BangladeshEyeCarePage() {
               </div>
               <div className="space-y-1">
                 <h3 className="font-bold text-base text-slate-900 font-bengali-heading">ডাঃ পারুলদীপ চাকমা</h3>
-                <p className="text-xs text-[#0c6ba1] font-semibold">MBBS, MS, FAEH</p>
+                <p className="text-xs text-[#0c6ba1] font-semibold">MBBS, MS, FAEH (Glaucoma)</p>
                 <p className="text-xs sm:text-[13px] text-slate-600 mt-1 leading-relaxed font-normal">
-                  গ্লুকোমা ও ক্যাটারাক্ট স্পেশালিস্ট (অরবিন্দ আই কেয়ার ফেলো)
+                  চিফ গ্লুকোমা ও ফ্যাকো সার্জন
                 </p>
               </div>
             </div>

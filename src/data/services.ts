@@ -282,7 +282,7 @@ export const servicesData: ServiceItem[] = [
       }
     ],
     "doctorInCharge": "Dr. Anurag Majumdar",
-    "doctorCredentials": "MBBS, MS (Ophthalmology) | Chairman and CEO, Senior Phaco Surgeon",
+    "doctorCredentials": "MBBS, MS | Chairman & CEO, Chief Phaco-Refractive Surgeon",
     "patientReview": {
       "quote": "I was terrified of having surgery on my only seeing eye. Dr. Anurag and the surgical team at Ashvini Netralaya treated me with so much warmth. The surgery took only 12 minutes, no injection at all! The very next day my vision was completely bright and colorful. Truly a five-star hospital in Agartala.",
       "patientName": "Bimalendu Debnath, 68",
@@ -689,7 +689,7 @@ export const servicesData: ServiceItem[] = [
       }
     ],
     "doctorInCharge": "Dr. Paichainda Mog",
-    "doctorCredentials": "MBBS, MS (Ophthalmology) | Chief Paediatric Ophthalmology Consultant",
+    "doctorCredentials": "MBBS, MS | Chief Paediatric Ophthalmology and Squint Surgeon",
     "patientReview": {
       "quote": "My 6-year-old daughter was teased at school because of her crossed eye. Dr. Paichainda diagnosed her amblyopia, prescribed glasses, and later performed surgery. Her eyes are now perfectly straight and her confidence has soared. We are forever grateful to Ashvini Netralaya.",
       "patientName": "Debolina Sen (Mother of Ananya, 6)",
@@ -888,7 +888,7 @@ export const servicesData: ServiceItem[] = [
       }
     ],
     "doctorInCharge": "Dr. Anurag Majumdar & Clinical Team",
-    "doctorCredentials": "MBBS, MS (Ophthalmology) | Comprehensive Ophthalmology & Anterior Segment",
+    "doctorCredentials": "MBBS, MS | Chairman & CEO, Chief Phaco-Refractive Surgeon",
     "patientReview": {
       "quote": "I thought I just needed new reading glasses. During the comprehensive checkup at Ashvini Netralaya, Dr. Anurag detected early glaucoma pressure that had no symptoms. Thanks to timely treatment, my optic nerve was saved. Highly recommend their complete checkup!",
       "patientName": "Swapan Kumar Roy, 52",
@@ -1089,7 +1089,7 @@ export const servicesData: ServiceItem[] = [
       }
     ],
     "doctorInCharge": "Dr. Paruldeep Chakma",
-    "doctorCredentials": "MBBS, MS (Ophthalmology) | Glaucoma Fellow & Senior Consultant",
+    "doctorCredentials": "MBBS, MS, FAEH (Glaucoma) | Chief Glaucoma & Phaco Surgeon",
     "patientReview": {
       "quote": "My eye pressure was dangerously high at 34 mmHg and 3 different eye drops weren't helping. Dr. Paruldeep performed a trabeculectomy at Ashvini Netralaya. My pressure has remained steady at 12 mmHg for over a year now, with zero eye drops! I can live without fear of going blind.",
       "patientName": "Haradhan Bhowmik, 62",
@@ -1290,7 +1290,7 @@ export const servicesData: ServiceItem[] = [
       }
     ],
     "doctorInCharge": "Dr. Subrata Saha",
-    "doctorCredentials": "MBBS, MS (Ophthalmology) | Chief Operating Officer & Senior Eye Surgeon",
+    "doctorCredentials": "MBBS, MS | Chief Operating Officer & Senior Phaco-Refractive Surgeon",
     "patientReview": {
       "quote": "My mother had completely lost her eyesight due to advanced white cataracts in both eyes. Dr. Subrata Saha operated on her under the Sarva Drishti Yojana at Ashvini Netralaya. She walked out of the hospital seeing clearly the very next day. It feels like a miracle for our family.",
       "patientName": "Gopal Chandra Das (Son of Minati Das, 72)",
@@ -1474,7 +1474,7 @@ export const servicesData: ServiceItem[] = [
       }
     ],
     "doctorInCharge": "Dr. Anurag Majumdar",
-    "doctorCredentials": "MBBS, MS (Ophthalmology) | Chairman and CEO, Senior Anterior Segment Surgeon",
+    "doctorCredentials": "MBBS, MS | Chairman & CEO, Chief Phaco-Refractive Surgeon",
     "patientReview": {
       "quote": "Three years after my cataract surgery, my vision started getting cloudy again. I thought my cataract had returned. Dr. Anurag explained it was after-cataract and performed a 3-minute YAG laser. I walked out with crystal-clear 6/6 vision again! No pain, no hassle. Wonderful experience.",
       "patientName": "Arati Deb, 65",
@@ -1839,7 +1839,7 @@ export const servicesData: ServiceItem[] = [
       }
     ],
     "doctorInCharge": "Dr. Paruldeep Chakma",
-    "doctorCredentials": "MBBS, MS (Ophthalmology) | Consultant Glaucoma & Diagnostic Specialist",
+    "doctorCredentials": "MBBS, MS, FAEH (Glaucoma) | Chief Glaucoma & Phaco Surgeon",
     "patientReview": {
       "quote": "My doctor suspected glaucoma but wasn't sure. Ashvini Netralaya performed the Zeiss OCT and Humphrey field test. The doctor showed me the 3D colored nerve map on screen and clearly explained that my optic nerve was healthy. The testing was so fast and comfortable.",
       "patientName": "Kakali Majumder, 45",
@@ -2182,7 +2182,7 @@ export const servicesData: ServiceItem[] = [
       }
     ],
     "doctorInCharge": "Dr. Paruldeep Chakma",
-    "doctorCredentials": "MBBS, MS (Ophthalmology) | Consultant Glaucoma Specialist",
+    "doctorCredentials": "MBBS, MS, FAEH (Glaucoma) | Chief Glaucoma & Phaco Surgeon",
     "patientReview": {
       "quote": "At other clinics I hated the eye pressure test because of cold drops and poking instruments. At Ashvini Netralaya, their computerized air-puff test was done in literally 5 seconds without touching my eye at all. Clean, modern, and completely painless.",
       "patientName": "Sujit Majumder, 50",
@@ -2369,7 +2369,7 @@ export const servicesData: ServiceItem[] = [
       }
     ],
     "doctorInCharge": "Dr. Anurag Majumdar",
-    "doctorCredentials": "MBBS, MS (Ophthalmology) | Cornea & Anterior Segment Specialist",
+    "doctorCredentials": "MBBS, MS | Chairman & CEO, Chief Phaco-Refractive Surgeon",
     "patientReview": {
       "quote": "Working 9 hours daily on computers as a bank manager, my eyes burned constantly and felt full of sand. Over-the-counter drops did nothing. Dr. Anurag diagnosed Meibomian Gland Dysfunction at Ashvini Netralaya and started targeted therapy. Within 3 weeks my burning was gone. Life-changing!",
       "patientName": "Sumita Chakraborty, 42",

@@ -1031,9 +1031,9 @@ export default function BangladeshEnglishPage() {
               </div>
               <div className="space-y-1">
                 <h3 className="font-bold text-base text-slate-900">Dr. Anurag Majumdar</h3>
-                <p className="text-xs text-[#0c6ba1] font-semibold">MBBS, MS (Ophthalmology)</p>
+                <p className="text-xs text-[#0c6ba1] font-semibold">MBBS, MS</p>
                 <p className="text-xs sm:text-[13px] text-slate-600 mt-1 leading-relaxed font-normal">
-                  Chairman and CEO (Phaco &amp; Anterior Segment Surgery)
+                  Chairman &amp; CEO • Chief Phaco-Refractive Surgeon
                 </p>
               </div>
             </div>
@@ -1050,9 +1050,9 @@ export default function BangladeshEnglishPage() {
               </div>
               <div className="space-y-1">
                 <h3 className="font-bold text-base text-slate-900">Dr. Subrata Saha</h3>
-                <p className="text-xs text-[#0c6ba1] font-semibold">MBBS, MS (Ophthalmology)</p>
+                <p className="text-xs text-[#0c6ba1] font-semibold">MBBS, MS</p>
                 <p className="text-xs sm:text-[13px] text-slate-600 mt-1 leading-relaxed font-normal">
-                  Chief Operating Officer (Phaco &amp; Anterior Segment Surgery)
+                  Chief Operating Officer • Senior Phaco-Refractive Surgeon
                 </p>
               </div>
             </div>
@@ -1069,9 +1069,9 @@ export default function BangladeshEnglishPage() {
               </div>
               <div className="space-y-1">
                 <h3 className="font-bold text-base text-slate-900">Dr. Dipanjali Majumder</h3>
-                <p className="text-xs text-[#0c6ba1] font-semibold">MBBS, MS (Ophthalmology)</p>
+                <p className="text-xs text-[#0c6ba1] font-semibold">MBBS, MS, Fellowship in Glaucoma</p>
                 <p className="text-xs sm:text-[13px] text-slate-600 mt-1 leading-relaxed font-normal">
-                  Glaucoma &amp; Phaco Surgeon (Fellowship in Glaucoma)
+                  Senior Glaucoma &amp; Phaco Surgeon
                 </p>
               </div>
             </div>
